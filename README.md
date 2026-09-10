@@ -3,7 +3,7 @@
 # Avanindra Bose
 ### Data Engineer · ML Systems · Analytics
 
-*Building production-grade data systems at the intersection of engineering and intelligence*
+*Building production-grade data systems at the intersection of engineering and artificial intelligence*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/avanindra-bose)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:avanindrabose0218@gmail.com)
